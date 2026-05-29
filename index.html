@@ -3,36 +3,290 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Verano Home | Gestión de Rentas Cortas en Ricaurte</title>
-<meta name="description" content="Administramos propiedades vacacionales en Ricaurte y alrededores. Maximizamos tus ingresos en Airbnb y Booking.">
+
+<title>Verano Home | Gestión Premium de Propiedades Vacacionales</title>
+
 <style>
-body {font-family: Arial, sans-serif; margin: 40px; background-color:#f4f4f4;}
-.container {background:white; padding:30px; border-radius:10px;}
-h1 {color:#1e3a8a;}
-button {background:#1e3a8a; color:white; padding:10px 20px; border:none; border-radius:5px;}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial, sans-serif;
+background:#f8f6f2;
+color:#1a1a1a;
+line-height:1.6;
+}
+
+header{
+background:#0F2744;
+padding:20px 8%;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+color:white;
+font-size:28px;
+font-weight:bold;
+}
+
+.menu a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-size:15px;
+}
+
+.hero{
+height:90vh;
+background:linear-gradient(rgba(15,39,68,.65),rgba(15,39,68,.65)),
+url('https://images.unsplash.com/photo-1566073771259-6a8506099945');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+}
+
+.hero-content{
+max-width:850px;
+color:white;
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:22px;
+margin-bottom:30px;
+}
+
+.btn{
+background:#B89B5E;
+color:white;
+padding:15px 30px;
+border:none;
+text-decoration:none;
+border-radius:6px;
+font-weight:bold;
+}
+
+.section{
+padding:80px 8%;
+}
+
+.section h2{
+font-size:40px;
+margin-bottom:25px;
+color:#0F2744;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+
+.dark{
+background:#0F2744;
+color:white;
+}
+
+.dark h2{
+color:white;
+}
+
+footer{
+background:#0F2744;
+color:white;
+text-align:center;
+padding:40px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:36px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+.menu{
+display:none;
+}
+
+}
+
 </style>
 </head>
+
 <body>
 
-<div class="container">
-<h1>Verano Home</h1>
-<h2>Gestión Profesional de Rentas Cortas en Ricaurte</h2>
+<header>
+<nav>
 
-<p>Administramos tu propiedad vacacional para maximizar ingresos y ocupación.</p>
+<div class="logo">
+VERANO HOME
+</div>
 
-<h3>¿Qué hacemos?</h3>
-<ul>
-<li>Publicación optimizada en Airbnb y Booking</li>
-<li>Gestión de huéspedes 24/7</li>
-<li>Optimización dinámica de precios</li>
-<li>Coordinación de limpieza y mantenimiento</li>
-</ul>
+<div class="menu">
+<a href="#inicio">Inicio</a>
+<a href="#propietarios">Propietarios</a>
+<a href="#propiedades">Propiedades</a>
+<a href="#experiencias">Experiencias</a>
+<a href="#nosotros">Nosotros</a>
+<a href="#contacto">Contacto</a>
+</div>
 
-<p><strong>¿Tienes una propiedad en Ricaurte o Girardot?</strong></p>
+</nav>
+</header>
 
-<button>Agenda tu diagnóstico gratuito</button>
+<section class="hero" id="inicio">
+
+<div class="hero-content">
+
+<h1>
+Disfrute su propiedad.
+Nosotros nos encargamos del resto.
+</h1>
+
+<p>
+Gestión premium de propiedades vacacionales en Ricaurte para propietarios que viven lejos.
+</p>
+
+<a href="#contacto" class="btn">
+Solicitar evaluación privada
+</a>
 
 </div>
+
+</section>
+
+<section class="section" id="propietarios">
+
+<h2>¿Vive lejos de su propiedad?</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Menos preocupaciones</h3>
+<p>Nos encargamos de la operación diaria.</p>
+</div>
+
+<div class="card">
+<h3>Mantenimiento</h3>
+<p>Supervisión constante de su inmueble.</p>
+</div>
+
+<div class="card">
+<h3>Más ingresos</h3>
+<p>Optimización de ocupación y tarifas.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section dark">
+
+<h2>Property Ready™</h2>
+
+<p>
+Antes de cada llegada verificamos que la propiedad esté impecable para usted y sus huéspedes.
+</p>
+
+</section>
+
+<section class="section" id="propiedades">
+
+<h2>Propiedades destacadas</h2>
+
+<p>
+Próximamente encontrará aquí nuestras propiedades administradas.
+</p>
+
+</section>
+
+<section class="section" id="experiencias">
+
+<h2>Experiencias en Ricaurte</h2>
+
+<p>
+Restaurantes, planes familiares y actividades para disfrutar durante su estancia.
+</p>
+
+</section>
+
+<section class="section" id="nosotros">
+
+<h2>Club Verano Home</h2>
+
+<p>
+Una comunidad de propietarios que valoran su tiempo, su patrimonio y la tranquilidad de delegar.
+</p>
+
+</section>
+
+<section class="section" id="contacto">
+
+<h2>Contacto</h2>
+
+<p>
+WhatsApp: +57 TU NUMERO
+</p>
+
+<p>
+hola@veranohome.co
+</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 Verano Home. Todos los derechos reservados.</p>
+
+</footer>
+
+<a class="whatsapp" href="#">
+WhatsApp
+</a>
 
 </body>
 </html>
